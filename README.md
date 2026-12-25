@@ -8,6 +8,18 @@ Free resources shared in videos on the [Flyke31 YouTube channel](https://www.you
 
 ## How to use a skill
 
+### Ask your agent (easy way)
+
+If your AI agent can read links and write files, give it the link to this repository and ask it to install the skill you want:
+
+```text
+Install the product-video-ads skill from https://github.com/Fleibian/flyke-resources for me.
+```
+
+Replace `product-video-ads` with the folder name of any skill in `skills/`.
+
+### Install manually
+
 1. Download this repository (click **Code → Download ZIP** on GitHub and unzip it) or clone it with `git clone https://github.com/Fleibian/flyke-resources.git`.
 2. Copy the skill folder you want from `skills/` (for example `skills/product-video-ads/`) into your AI agent's skills folder:
    - **Claude Code:** `~/.claude/skills/`
