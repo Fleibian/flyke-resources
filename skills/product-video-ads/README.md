@@ -12,7 +12,7 @@ Unzip first where a step says "folder". The folder is called `product-video-ads`
 
 | Your agent | What to do |
 |---|---|
-| **Claude** (web or desktop) | Turn on code execution in Settings, Capabilities. Open Plugins, Add, Upload plugin, and pick the zip file. In the older layout: Customize, Skills, Upload a skill. |
+| **Claude** (web or desktop) | Turn on code execution in Settings, Capabilities. Open Plugins, Add, Upload plugin, and pick [the zip file](https://github.com/Fleibian/flyke-resources/releases/latest/download/product-video-ads.zip). In the older layout: Customize, Skills, Upload a skill. |
 | **Claude Code** | Put the folder into `~/.claude/skills/` |
 | **OpenAI Codex** | Put the folder into `~/.agents/skills/` |
 | **Google Antigravity** | Put the folder into `~/.gemini/config/skills/` |
